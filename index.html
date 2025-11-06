@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESTUARENT WEBSITE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="navbar">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </div>
+        <div class="nav-bottom">
+            <div class="nav-logo">
+                <h1><Span style="color: #B89C65;">Book</Span>mytable</h1>
+                <p>Never wait for your meal</p>
+            </div>
+            <div class="nav-search">
+                <p class="search">Search</p>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="register-menu">
+                <button onclick="openMainPopup()">Register</button>
+                <div id="mainPopup" class="popup">
+                    <div class="popup-content">
+                        <h1>Register Free!</h1>
+                        <span class="close-register" onclick="closeMainPopup()">&times;</span>
+
+                        <input type="email" id="email" placeholder="Enter your e-mail" onclick="fillEmail()">
+                        <input type="password" id="password" placeholder="Password" onclick="fillPassword()">
+                        <div class="login-flex">
+                            <a href="home.html"> <button class="login-btn"
+                                    onclick="openNestedPopup()">Login</button></a>
+                            <p class="login-para">Forget your password?</p>
+                        </div>
+                        <br>
+                        <div class="signup-use">
+
+                            <h2>Sign Up Using</h2>
+
+                        </div>
+                        <div class="register-link">
+                            <img src="images/register.JPG" alt="">
+                        </div>
+                        <div class="create-account">
+                            <p class="acc1">Don't have an account ?</p>
+                            <p class="acc2">Create New Account</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="home-relative">
+        <img src="images/Frame 419.png" alt="">
+        <div class="home-abs">
+            <h1>Book table at your favourite restaurent and <br>
+                get served instantiy</h1>
+        </div>
+
+
+    </section>
+    <section class="autoslide-bg">
+        <h1>Exlpore restaurant your city</h1>
+        <div class="scroll-area">
+            <div class="track" id="track">
+                <div class="card">
+                    <a href="help.html"><img src="images/chennai.png" alt="1"></a>
+                    <div class="caption"><a href="help.html">Chennai </a></div>
+
+                </div>
+                <div class="card">
+                    <a href="home.html"><img src="images/bangalore.png" alt="2"></a>
+                    <div class="caption"><a href="help.html">Bangalore</a></div>
+                </div>
+                <div class="card">
+                    <a href="help.html"><img src="images/Mumbai.png" alt="3"></a>
+                    <div class="caption"><a href="help.html">Mumbai</a></div>
+                </div>
+                <div class="card">
+                    <a href="help.html"><img src="images/bangalore.png" alt="4"></a>
+                    <div class="caption"><a href="help.html">Hyderabad</a></div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <br>
+    <section class="how-work">
+        <h1>How it Works</h1>
+        <div class="work-container">
+            <div class="work-item">
+                <img src="images/search.JPG" alt="">
+                <h2>Search restaurent</h2>
+            </div>
+            <div class="work-item">
+                <img src="images/calender.jpg" alt="">
+                <h2>Select date/time</h2>
+            </div>
+            <div class="work-item">
+                <img src="images/table.JPG" alt="">
+                <h2>Reserve your table</h2>
+            </div>
+            <div class="work-item">
+                <img src="images/sppon.JPG" alt="">
+                <h2>Get served instantiy</h2>
+            </div>
+
+        </div>
+    </section>
+    <br>
+    <section class="reviews-relative">
+        <img src="images/Frame 30682.png" alt="">
+        <div class="reviews-abs">
+            <h2>Customer Reviews</h2>
+        </div>
+        <div class="customer-container">
+            <div class="customer-info">
+                <img src="images/photo1.png" alt="">
+                <p>Aman.p</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3>Create and excellent service</h3>
+            </div>
+            <div class="customer-info">
+                <img src="images/photo2.png" alt="">
+                <p>David.p</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3>Great and excellent service</h3>
+            </div>
+            <div class="customer-info">
+                <img src="images/photo3.png" alt="">
+                <p>Gopi.p</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3>Flexible service</h3>
+            </div>
+        </div>
+    </section>
+    <section class="inbox-flex">
+        <div class="inbox-item">
+            <img src="images/map.png" alt="" width="500">
+            <div class="map-abs">
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h1><span style="color: #4E61D3;">G</span><span style="color: #BF092F;">O</span><span
+                            style="color: #B6771D;">O</span><span style="color: #4E61D3;">G</span><span
+                            style="color: #4C763B;">L</span><span style="color: #BF092F;">E</span></h1>
+                </div>
+                <div class="map-icon">
+                    <div class="phone">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>(123) 8940-985498</p>
+                    </div>
+                    <div class="phone">
+                        <i class="fa-regular fa-envelope"></i>
+                        <p>info@Bookmytable.com</p>
+                    </div>
+                    <div class="phone">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Chennai 54375387</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="inbox-item">
+            <h2>Get Offers in Your Inbox</h2>
+            <div class="subscribe-info">
+                <div class="enter-mail">
+                    <h3>Enter Your mail</h3>
+                </div>
+                <div class="subscribe">
+                    <h3>Subscribe</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-bg">
+            <div class="footer-container">
+                <div class="footer-item">
+                    <h1>Company</h1>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Customer Reviews</li>
+                        <li>Add Your Restaurent</li>
+
+                    </ul>
+                </div>
+                <div class="footer-item">
+                    <h1>Policy Info</h1>
+                    <ul>
+                        <li>Terms & Conditions</li>
+                        <li>Cookies policy</li>
+                        <li>Cancellation Policy</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div class="footer-item">
+                    <h1>Cities</h1>
+                    <ul>
+                        <li>Chennai</li>
+                        <li>Banglore</li>
+                        <li>Hyderabad</li>
+                        <li>Mumbai</li>
+
+                    </ul>
+                </div>
+                <div class="footer-item">
+                    <h1>Help</h1>
+                    <ul>
+                        <li>Booking Status</li>
+                        <li>Add Restuarent</li>
+
+                    </ul>
+                </div>
+
+            </div>
+            
+            <hr style="margin:50px;font-weight: 700;">
+            
+            <div class="footitem-bottom">
+                <div class="footitem-bottominfo">
+                 <p>Restuarent in Chennai </p>
+                 <p>Restuarent in Pune</p>
+                </div>
+                <div class="footitem-bottominfo">
+                    <p>Restuarent in Banglore </p>
+                    <p>Restuarent in Kolkata</p>
+                </div>
+                <div class="footitem-bottominfo">
+                    <p>Restuarent in Hyderabad </p>
+                    <p>Restuarent in Mumbai</p>
+                </div>
+                
+            </div>
+        </div>
+        <div class="footer-black">
+            <div class="footer-blackcontent">
+                <p>© 2025 Book My Table.Co.in. All rights reserved</p>
+                <div class="social-icon">
+                    <i class="fa-brands fa-facebook" style="color: #4E61D3;"></i>
+                    <i class="fa-brands fa-twitter" style="color: #4E61D3;"></i>
+                    <i class="fa-brands fa-instagram" style="color: purple;"></i>
+                </div>
+            </div>
+            <div class="footer-icons">
+                <div class="phone-foot">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>(123) 8940-985498</p>
+                </div>
+                <div class="phone-foot">
+                    <i class="fa-regular fa-envelope"></i>
+                    <p>info@Bookmytable.com</p>
+                </div>
+                <div class="phone-foot">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Chennai 54375387</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script/script.js"></script>
+</body>
+
+</html>
